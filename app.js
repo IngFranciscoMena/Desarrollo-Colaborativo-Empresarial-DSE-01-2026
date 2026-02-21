@@ -5,3 +5,7 @@ let productos = [
     { id: 2, nombre: "Producto 2", precio: 25 },
     { id: 3, nombre: "Producto 3", precio: 40 }
 ];
+// ===========================
+// INICIALIZAR LISTA
+// ===========================
+document.addEventListener("DOMContentLoaded", renderProductos);
