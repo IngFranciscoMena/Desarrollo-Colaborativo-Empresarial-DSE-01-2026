@@ -1,6 +1,6 @@
 // Muestra los productos en la lista
 function renderProductos() {
-    const lista = document.getElementById("listaProductos");
+    const lista = document.getElementById("listadeProductos");
     lista.innerHTML = "";
 
     productos.forEach(producto => {
