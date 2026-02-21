@@ -1,3 +1,4 @@
+// Muestra los productos en la lista
 function renderProductos() {
     const lista = document.getElementById("listaProductos");
     lista.innerHTML = "";
