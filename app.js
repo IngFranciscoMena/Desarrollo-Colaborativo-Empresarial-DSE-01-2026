@@ -47,18 +47,3 @@ document.addEventListener("DOMContentLoaded", renderProductos);
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-// ===========================
-// INICIALIZAR LISTA
-// ===========================
-document.addEventListener("DOMContentLoaded", renderProductos);
