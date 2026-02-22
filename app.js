@@ -20,4 +20,10 @@ function renderProductos() {
     });
 }
 
+function agregarProducto() {
+    const nombre = document.getElementById("nombre").value.trim();
+    const precio = parseFloat(document.getElementById("precio").value);
+
+
+}
 
